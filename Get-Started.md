@@ -1,1 +1,1 @@
-# Getting Started
+### First things first, paperwork.
