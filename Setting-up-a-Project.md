@@ -48,3 +48,27 @@ After creating the milestones, the next part is to add the issues to each milest
 
 **If you did this correctly you should see a screen matching this.**
 > ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Issues/issue-detail.png)
+
+## Setting up Trello
+
+After creating all of your issues, you will then create a Trello board identical to this [one](https://trello.com/b/dYv5LuZ4/example). 
+
+### Add the following lists.
+
+- Blocking
+- Open
+- In Progress
+- In Review
+- Closed
+
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Trello/trello-detail.png)
+
+### Create the labels to match the issue labels.
+
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Trello/trello-labels.png)
+
+### Add the Coding Task Issues to Open.
+
+Complete the fields, and make sure to label them correctly. Then add yourself as a member to each one, along with the developer who will be working on which one if you have assigned any of them. These should reflect Github Issues as much as possible. Be sure and include the Issue Number as well!
+
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Trello/open-detail.png)
