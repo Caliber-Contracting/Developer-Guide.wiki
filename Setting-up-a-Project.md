@@ -24,6 +24,10 @@ If all this is done correctly, you will see the screen below:
 
 > ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/milestone-detail.png)
 
+### Labels
+
+This set is very simple, visit this repos [Labels](https://github.com/Caliber-Contracting/Developer-Guide/labels) and duplicate them in your project. You can find descriptions of what they are [here](Definitions#labels).
+
 ### Issues
 
 After creating the milestones, the next part is to add the issues to each milestone. This will be a detailed breakdown of each part of what the milestone consists of. Issues can be either three things, [SPIKES](Definitions#spikes), [Coding Tasks](Definitions#coding-tasks), or [Bugs](Definitions#bugs). For set up we will only deal with the second one, **Coding Tasks**. Click on each of the above for a detailed description of each, but essentially a Coding Task is a piece of coding that contributes to a major feature.
