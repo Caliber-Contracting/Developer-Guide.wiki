@@ -6,6 +6,22 @@ This will consist of creating milestones and issues on Github, creating the rele
 
 ### Milestones
 
-In every project under issues there are Milestones. If you would like an example, you can check out this project for an Example of a [Milestone](). At the start of the project you will receive documentation over the milestones including dates, major features, and any other resources needed.
+In every project under issues there are Milestones. If you would like an example, you can check out this project for an Example of a [Milestone](https://github.com/Caliber-Contracting/Developer-Guide/milestones). At the start of the project you will receive documentation over the milestones including dates, major features, and any other resources needed.
+
+1. Create a Milestone 
+
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/new-milestone-button.png)
+
+After clicking on the button you see above, you will be prompted to fill out three sections.
+
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/create-milestone-screen.png)
+
+- Title: This should be the milestone name, most likely provided.
+- Description: You will insert a meaningful description, a detailed description of each major feature, and any relevant links provided or needed by the developers.
+- Date: When the milestone should be completed. Putting this early rather than later, will ensure the developers have time to complete this before the client in expecting it.
+
+If all this is done correctly, you will see the screen below:
+
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/milestone-detail.png)
 
 
