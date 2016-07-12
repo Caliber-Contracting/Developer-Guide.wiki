@@ -77,4 +77,4 @@ Complete the fields, and make sure to label them correctly. Then add yourself as
 
 As Project Manager, it is your job to establish the flow of submitting code. Follow the link below to learn how developers will complete issues, milestones, and use the project structure you have established.
 
-[Starting a Project](Starting-a-Project)
+## [Starting a Project](Starting-a-Project)
