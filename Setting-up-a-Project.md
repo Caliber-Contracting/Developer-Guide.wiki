@@ -72,3 +72,9 @@ After creating all of your issues, you will then create a Trello board identical
 Complete the fields, and make sure to label them correctly. Then add yourself as a member to each one, along with the developer who will be working on which one if you have assigned any of them. These should reflect Github Issues as much as possible. Be sure and include the Issue Number as well!
 
 > ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Trello/open-detail.png)
+
+## Code Submission
+
+As Project Manager, it is your job to establish the flow of submitting code. Follow the link below to learn how developers will complete issues, milestones, and use the project structure you have established.
+
+[Starting a Project](Starting-a-Project)
