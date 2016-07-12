@@ -8,11 +8,11 @@ This will consist of creating milestones and issues on Github, creating the rele
 
 In every project under issues there are Milestones. If you would like an example, you can check out this project for an Example of a [Milestone](https://github.com/Caliber-Contracting/Developer-Guide/milestones). At the start of the project you will receive documentation over the milestones including dates, major features, and any other resources needed.
 
-1. Create a Milestone 
+**Create a Milestone**
 
 > ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/new-milestone-button.png)
 
-After clicking on the button you see above, you will be prompted to fill out three sections.
+**After clicking on the button you see above, you will be prompted to fill out three sections.**
 
 > ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/create-milestone-screen.png)
 
@@ -20,7 +20,7 @@ After clicking on the button you see above, you will be prompted to fill out thr
 - Description: You will insert a meaningful description, a detailed description of each major feature, and any relevant links provided or needed by the developers.
 - Date: When the milestone should be completed. Putting this early rather than later, will ensure the developers have time to complete this before the client in expecting it.
 
-If all this is done correctly, you will see the screen below:
+**If all this is done correctly, you will see the screen below:**
 
 > ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Milestones/milestone-detail.png)
 
@@ -31,3 +31,20 @@ This set is very simple, visit this repos [Labels](https://github.com/Caliber-Co
 ### Issues
 
 After creating the milestones, the next part is to add the issues to each milestone. This will be a detailed breakdown of each part of what the milestone consists of. Issues can be either three things, [SPIKES](Definitions#spikes), [Coding Tasks](Definitions#coding-tasks), or [Bugs](Definitions#bugs). For set up we will only deal with the second one, **Coding Tasks**. Click on each of the above for a detailed description of each, but essentially a Coding Task is a piece of coding that contributes to a major feature.
+
+**Create the issue.**
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Issues/create-issue.png)
+
+**Fill out the details and answer the questions below.**
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Issues/issue-form-screen.png)
+
+- What am I building?
+
+- How am I building it?
+
+- When will I know I am finished building it?
+
+- What tests need to be written?
+
+**If you did this correctly you should see a screen matching this.**
+> ![](https://github.com/Caliber-Contracting/Developer-Guide/raw/master/Wiki-Assets/Images/Issues/issue-detail.png)
