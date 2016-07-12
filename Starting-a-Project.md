@@ -1,1 +1,3 @@
-As a developer 
+As a developer you will be responsible to adhering to the flow of development structured by Caliber and outlined by your Project Manager. Following this will ensure that we successfully meet deadlines and write clean, concise code, and write the appropriate tests.
+
+Starting a Project will consist of learning about the structure of each Project, following the code submission procedures, and writing tests that cover your code. We have put this system in place to help you, not hinder your development. We have a zero-tolerance policy to ignoring or customizing the guide below.
