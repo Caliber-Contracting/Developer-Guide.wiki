@@ -4,4 +4,4 @@ Before we can get started, we need you to complete the tax documents and underst
 
 If you are a developer, please proceed [here](Your-relationship-to-Caliber,-Developer).
 
-If you are a project manager or full time hire, please proceed [here]().
+If you are a project manager or full time hire, please proceed [here](Your-relationship-to-Caliber,-Full-Time).
