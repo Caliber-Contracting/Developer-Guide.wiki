@@ -18,6 +18,6 @@ Github is the tool you are currently on and the tool we will be using for everyt
 
 Within each project repository are [Milestones](https://github.com/Caliber-Contracting/Developer-Guide/milestones). These are the major problems or feature sets of a project. When you receive you project, the first thing you should do is review your Milestones. Your Project Manager will have created these.
 
-### Issues
+## Issues
 
 These are the meat of the project, within each Milestone of a project, are [Issues](https://github.com/Caliber-Contracting/Developer-Guide/issues). They can be [labeled]() as three different types of Issues. [SPIKES](), [Coding Tasks](), and [Bugs](). You will be dealing with all three as you move through a project. 
