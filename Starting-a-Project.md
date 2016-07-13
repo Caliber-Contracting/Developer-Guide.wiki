@@ -20,4 +20,8 @@ Within each project repository are [Milestones](https://github.com/Caliber-Contr
 
 ## Issues
 
-These are the meat of the project, within each Milestone of a project, are [Issues](https://github.com/Caliber-Contracting/Developer-Guide/issues). They can be [labeled]() as three different types of Issues. [SPIKES](), [Coding Tasks](), and [Bugs](). You will be dealing with all three as you move through a project. 
+These are the meat of the project, within each Milestone of a project, are [Issues](https://github.com/Caliber-Contracting/Developer-Guide/issues). They can be [labeled]() as three different types of Issues. [SPIKES](), [Coding Tasks](), and [Bugs](). You will be dealing with all three as you move through a project.
+
+### SPIKES
+
+These issues represent something you want 
